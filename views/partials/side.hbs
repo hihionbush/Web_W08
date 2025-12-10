@@ -1,0 +1,9 @@
+<h6 class="text-uppercase text-muted mb-3 fw-bold">Danh mục sản phẩm</h6>
+<ul class="nav flex-column">
+    {{#each categories}}
+    <li class="nav-item">
+        <a class="nav-link {{#if this.current}}active{{/if}}"
+           href="/categories/{{this.name}}">{{this.name}}</a>
+    </li>
+    {{/each}}
+</ul>

@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "title": "Kem Dưỡng La Roche-Posay Cicaplast Baume B5+ (40ml)",
+    "price_vn": 288000,
+    "price_display": "288.000VND",
+    "description": "Kem Dưỡng Đa Công Dụng giúp phục hồi da sau 1H và bảo vệ hàng rào độ ẩm da với công nghệ cải tiến mới Tribioma và Vitamin B5 5%.",
+    "category": "Kem Dưỡng",
+    "details": "Thương Hiệu: La Roche-Posay, Xuất xứ: Pháp, Loại da: Da nhạy cảm. Thành phần chính: TRIBIOMA, 5% VITAMIN B5 (PANTHENOL), MADECASSOSIDE. Công dụng: Tăng cường tái tạo tế bào, giảm sưng, làm dịu và ngăn ngừa kích ứng da.",
+    "image": "p1.png"
+  },
+  {
+    "id": 2,
+    "title": "Sữa Chống Nắng Anessa Cho Da Nhạy Cảm & Trẻ Em (60ml)",
+    "price_vn": 439000,
+    "price_display": "439.000VND",
+    "description": "Chống Nắng Vật Lý với Smooth Protect Air, dịu lành cho da nhạy cảm và trẻ em từ 6 tháng tuổi. SPF50+/PA++++.",
+    "category": "Chống Nắng",
+    "details": "Thương Hiệu: Anessa, Xuất xứ: Nhật Bản, Loại da: Da nhạy cảm. Công thức không chứa cồn/màu/mùi/paraben. Dễ dàng làm sạch với xà phòng.",
+    "image": "p2.png"
+  },
+  {
+    "id": 3,
+    "title": "Kem Chống Nắng Skin1004 Madagascar Centella Air-Fit Suncream Plus (50ml)",
+    "price_vn": 237000,
+    "price_display": "237.000VND",
+    "description": "Kem chống nắng vật lý với công thức chứa thêm 20% chiết xuất rau má giúp phục hồi, làm dịu da. Nâng tông da tự nhiên, không bết dính.",
+    "category": "Chống Nắng",
+    "details": "Thương Hiệu: Skin1004, Xuất xứ: Hàn Quốc. Thành phần chính: 20% Chiết xuất rau má Madagascar, Madewhite. Độ an toàn: Không dầu, không Parabens.",
+    "image": "p3.png"
+  },
+  {
+    "id": 4,
+    "title": "Combo 2 Nước Tẩy Trang Bí Đao Cocoon (2x500ml)",
+    "price_vn": 363000,
+    "price_display": "363.000VND",
+    "description": "Tẩy trang thuần chay chuyên biệt cho da dầu và da mụn nhạy cảm, giúp làm sạch hiệu quả lớp trang điểm và dầu thừa.",
+    "category": "Tẩy Trang",
+    "details": "Thương Hiệu: Cocoon, Xuất xứ: Việt Nam, Loại da: Da dầu/mụn. Thành phần chính: Bí đao, Rau má, Tinh dầu tràm trà. Độ an toàn: Không cồn, sulfate, paraben, dầu khoáng.",
+    "image": "p4.png"
+  },
+  {
+    "id": 5,
+    "title": "Sữa Chống Nắng Anessa Dưỡng Da Kiềm Dầu (60ml)",
+    "price_vn": 438000,
+    "price_display": "438.000VND",
+    "description": "Sản phẩm kiềm dầu với công nghệ Auto Veil chống đứt gãy màng lọc UV, bền chặt trước nước, mồ hôi và nhiệt độ cao. Thích hợp da dầu.",
+    "category": "Chống Nắng",
+    "details": "Thương Hiệu: Anessa, Xuất xứ: Nhật Bản, Loại da: Da dầu/hỗn hợp dầu. Công nghệ: Auto Veil. Bổ sung tinh chất Sun Essence giúp dưỡng ẩm.",
+    "image": "p5.png"
+  },
+  {
+    "id": 6,
+    "title": "Nước Tẩy Trang Bioderma Sensibio H2O (500ml)",
+    "price_vn": 305000,
+    "price_display": "305.000VND",
+    "description": "Nước tẩy trang Micellar đầu tiên trên thế giới, làm sạch sâu, loại bỏ 99% lớp trang điểm mà không cần rửa lại với nước. pH sinh lý 5.5.",
+    "category": "Tẩy Trang",
+    "details": "Thương Hiệu: Bioderma, Xuất xứ: Pháp, Loại da: Da nhạy cảm. Công nghệ: Micellar. Độ an toàn: Không hương liệu, cồn, paraben, không gây mụn.",
+    "image": "p6.png"
+  },
+  {
+    "id": 7,
+    "title": "Nước Hoa Hồng Klairs Không Mùi Cho Da Nhạy Cảm (180ml)",
+    "price_vn": 233000,
+    "price_display": "233.000VND",
+    "description": "Toner với Phyto-Oligo và Axit Amin, cân bằng độ pH và cấp ẩm sâu, kéo dài độ ẩm hơn 20% so với toner thông thường.",
+    "category": "Nước Hoa Hồng",
+    "details": "Thương Hiệu: Klairs, Xuất xứ: Hàn Quốc, Loại da: Da nhạy cảm. Thành phần chính: Sodium Hyaluronate, β-glucan, Chiết xuất rau má. Không chứa tinh dầu tự nhiên (unscented).",
+    "image": "p7.png"
+  },
+  {
+    "id": 8,
+    "title": "Combo Cocoon Nước Cân Bằng Sen + Tẩy Trang Bí Đao (310ml+500ml)",
+    "price_vn": 246000,
+    "price_display": "246.000VND",
+    "description": "Combo chăm sóc da dầu mụn nhạy cảm: Tẩy trang sạch sâu và Toner Sen Hậu Giang làm dịu, phục hồi hàng rào độ ẩm da.",
+    "category": "Combo",
+    "details": "Thương Hiệu: Cocoon, Xuất xứ: Việt Nam. Toner Sen: Madecassoside, Vitamin B12, Beta-glucan. Tẩy Trang: Bí đao, Tràm trà.",
+    "image": "p8.png"
+  },
+  {
+    "id": 9,
+    "title": "Kem Chống Nắng L'Oreal X20 Thoáng Da Mỏng Nhẹ (50ml)",
+    "price_vn": 250000,
+    "price_display": "250.000VND",
+    "description": "Chống nắng bền bỉ tối đa với màng lọc Mexoryl SX & XL, cản tia UVA/UVB suốt 8 tiếng. Dưỡng sáng và mờ thâm nám.",
+    "category": "Chống Nắng",
+    "details": "Thương Hiệu: L'Oreal, Xuất xứ: Pháp, Loại da: Da thường/Mọi loại da. Thành phần chính: Niacinamide. Hiệu ứng làm sáng da tức thì.",
+    "image": "p9.png"
+  },
+  {
+    "id": 10,
+    "title": "Nước Tẩy Trang L'Oreal Tươi Mát Cho Da Dầu (400ml)",
+    "price_vn": 137000,
+    "price_display": "137.000VND",
+    "description": "Ứng dụng công nghệ Micellar, loại bỏ hoàn toàn bụi bẩn và lớp trang điểm. Dạng nước tươi mát, không gây nhờn dính, không cần rửa lại với nước.",
+    "category": "Tẩy Trang",
+    "details": "Thương Hiệu: L'Oreal, Xuất xứ: Pháp, Loại da: Da dầu/hỗn hợp dầu. Độ an toàn: Không chứa cồn, hương liệu, paraben.",
+    "image": "p10.png"
+  }
+]
